@@ -11,7 +11,7 @@ real-usage training-distribution evidence for #41.
 
 | Gate | Decision | Evidence |
 | --- | --- | --- |
-| Runtime-surface / public-wire gate | `allowed` | Reference-only: #52 recorded `terminal-consumer-integration-ready` and a complete bounded runtime-surface matrix in `docs/runtime-surface-validation-matrix.md`. |
+| Runtime-surface / public-wire gate | `allowed` | Reference-only: #52 recorded `terminal-consumer-integration-ready` and a complete bounded runtime-surface matrix in the core repo's [`docs/runtime-surface-validation-matrix.md`](https://github.com/tizerluo/holp/blob/main/docs/runtime-surface-validation-matrix.md). |
 | Usable UI real-usage data collection | `pending-user-validation` | No explicit human-authored real-use validation record has been captured for the current #87/#89/#91 Go TUI Harness Workspace stack. Automated smoke and Commander-run demos are not enough. |
 | cmux product readiness | `cmux-pending-user-validation` | Reference-only: #52 remains the canonical source for the current cmux product-readiness marker. #76 has not recorded a human cmux acceptance transcript. |
 | Learned-router real-usage data for #41 | `blocked` | #41 may rely on the #52 runtime-surface/public-wire gate, but future data cannot be counted as real-usage training-distribution evidence until this document records the usable UI gate as allowed. |

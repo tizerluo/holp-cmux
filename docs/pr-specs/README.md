@@ -1,6 +1,6 @@
 # holp-cmux PR SPEC 索引
 
-本仓承接核心仓 [holp](https://github.com/tizerluo/holp) 的 Harness Workspace UI 链(原 holp 仓 issue #66 → #103)。这些 spec 从核心仓原样迁入,历史编号指向核心仓的 issue/PR;拆仓后的新工作在本仓开新编号。
+本仓承接核心仓 [holp](https://github.com/tizerluo/holp) 的 Harness Workspace UI 链(原 holp 仓 issue #66 → #103)。这些 spec 从核心仓原样迁入,历史编号指向核心仓的 issue/PR;spec 文内出现的 `daemon/`、`docs/positioning.md`、`scripts/smoke/` 等仓内相对路径同样指核心仓文件——历史原样保留,不做改写。拆仓后的新工作在本仓开新编号。
 
 协议/adapter/runtime-surface 链的 spec(PR1-PR17、issue-11/45/47-52/54/63/65)仍在核心仓 `docs/pr-specs/`。
 
