@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Typecheck and test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --ignore-scripts
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Test
+        run: npm test
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: consumers/harness-workspace/tui/go.mod
+          cache-dependency-path: consumers/harness-workspace/tui/go.sum
+
+      - name: Go TUI tests
+        working-directory: consumers/harness-workspace/tui
+        run: go test ./...
+
+      - name: Whitespace check (git diff --check)
+        run: git --no-pager diff --check $(git hash-object -t tree /dev/null) HEAD
+
+      - name: Audit runtime dependencies
+        run: npm audit --omit=dev

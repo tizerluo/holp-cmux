@@ -1,0 +1,19 @@
+.DS_Store
+**/.DS_Store
+
+# Node / toolchain
+node_modules/
+*.log
+
+# GitNexus local index/context (regenerated; do not upload to GitHub)
+/.gitnexus/
+/.codegraph/
+/.claude/
+/CLAUDE.md
+/AGENTS.md
+/Claude.md
+/agents.md
+
+# Session handoff files (local cross-session continuity; not repo content)
+HANDOFF.md
+/.handoffs/
