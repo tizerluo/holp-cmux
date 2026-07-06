@@ -27,6 +27,7 @@
 - [Issue #97 - Real Agent-Interactive Entry](./issue-97-real-agent-interactive-harness-workspace-entry.md)
 - [Issue #99 - `holp` Native-Style Same-Pane CLI Entry](./issue-99-holp-native-same-pane-cli-entry.md)
 - [Issue #101 - Focus And Worker Refresh](./issue-101-holp-focus-and-worker-refresh.md)
+- [Issue #103 - Harness Workspace Continuity Affordance Completion](./issue-103-harness-workspace-continuity-affordances.md):#99/#102 后的 continuity/operator 补修:attach command 派生、rerun goal 暴露、continue unsupported 收窄为 action-level limitation;不改 daemon/core/protocol,不声明 `cmux-ready`、#41 sufficiency、#36 readiness。(原 holp 仓 PR #104 移植,在本仓重新过 review/验收)
 
 ## 拆分原则
 
